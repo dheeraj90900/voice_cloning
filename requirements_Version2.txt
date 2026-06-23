@@ -1,0 +1,5 @@
+# Requires Python 3.9–3.11 (XTTS-v2 does NOT support 3.12+)
+TTS==0.22.0
+gradio==4.44.0
+indic-transliteration==2.3.63
+torch
